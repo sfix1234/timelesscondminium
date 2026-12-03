@@ -486,7 +486,7 @@ export default async function HomePage() {
           <div className="artisan-card__overlay artisan-card__overlay--light">
             <div className="artisan-card__copy">
               <p className="artisan-card__role">Sculpture</p>
-              <h3 className="artisan-card__name" data-ja="江里康慧" data-en="Koukei Eri" data-zh-hans="江里康慧" data-zh-hant="江里康慧">江里康慧</h3>
+              <h3 className="artisan-card__name" data-ja="江里康慧" data-en="Kokei Eri" data-zh-hans="江里康慧" data-zh-hant="江里康慧">江里康慧</h3>
             </div>
             <button className="artisan-card__more" type="button" data-artisan="5" aria-label="江里康慧の詳細">+</button>
           </div>
@@ -1042,9 +1042,9 @@ export default async function HomePage() {
         <div className="artisan-detail__meta">
           <div className="artisan-detail__meta-copy">
             <p className="artisan-detail__role">Sculpture</p>
-            <p className="artisan-detail__jp" data-ja="江里康慧" data-en="Koukei Eri">江里康慧</p>
+            <p className="artisan-detail__jp" data-ja="江里康慧" data-en="Kokei Eri">江里康慧</p>
           </div>
-          <p className="artisan-detail__en">KOUKEI ERI</p>
+          <p className="artisan-detail__en">KOKEI ERI</p>
         </div>
         <p className="artisan-detail__text" data-ja={"1943年生まれ。仏師・江里宗平の長男として京都に生まれた、仏像彫刻の第一人者。現代の仏師の中で、人間国宝に最も近い人物の一人と称されている。伝統的な木彫技法に現代的な感性を融合させ、独創性と精神性の高い作品を制作している。"} data-zh-hans="1943年生。以佛师江里宗平长子身份生于京都，为佛像雕刻的第一人者。在现代佛师之中，被称为最接近人间国宝的人物之一。融合传统木雕技法与现代感性，创作出独创性与精神性皆高的作品。" data-zh-hant="1943年生。以仏師江里宗平長子身份生於京都，為仏像雕刻的第一人者。在現代仏師之中，被稱為最接近人間國寶的人物之一。融合傳統木雕技法與現代感性，創作出獨創性與精神性皆高的作品。" data-en="Born in 1943 in Kyoto as the eldest son of Buddhist sculptor S\u014Dhei Eri, he is regarded as the foremost master of Buddhist carving in Japan today, widely recognized as one of the living craftsmen closest to be designed as Living National Treasure. His works fuse traditional wood-carving techniques with a contemporary sensibility, achieving a rare combination of originality and profound spiritual depth.">
           1943年生まれ。仏師・江里宗平の長男として京都に生まれた、仏像彫刻の第一人者。現代の仏師の中で、人間国宝に最も近い人物の一人と称されている。伝統的な木彫技法に現代的な感性を融合させ、独創性と精神性の高い作品を制作している。
@@ -1066,7 +1066,7 @@ export default async function HomePage() {
           <li data-ja="聖武天皇御像" data-zh-hans="中尊寺奉纳佛像（世界遗产相关）" data-zh-hant="聖武天皇御像" data-en={"Dedicated Buddhist image for Ch\u016Bson-ji (World Heritage Site)"}>聖武天皇御像</li>
           <li data-ja="源頼朝像" data-zh-hans="平安佛所佛像制作活动" data-zh-hant="源賴朝像" data-en={"Buddhist image creation at Heian Bussh\u014D"}>源頼朝像</li>
         </ul>
-        <ArtisanProfessionalsGallery artisanId="5" artisanName="KOUKEI ERI" />
+        <ArtisanProfessionalsGallery artisanId="5" artisanName="KOKEI ERI" />
       </article>
 
       <article className="artisan-detail__content" data-artisan-detail="6">
